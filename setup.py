@@ -8,7 +8,7 @@ __version__ = "0.0.0"
 REPO_NAME = "kidney-Disease-AA"
 AUTHOR_USER_NAME = "alhakimia542-ctrl"
 SRC_REPO = "kidneyDiseaseClassifier"
-AUTHOR_EMAIL = "kalema3502@gmail.com"
+AUTHOR_EMAIL = "alhakimia542@gmail.com"
 
 setuptools.setup(
     name=SRC_REPO,

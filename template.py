@@ -4,7 +4,7 @@ import logging
 
 logging.basicConfig(level=logging.INFO, format='[%(asctime)s]: %(message)s:')
 
-project_name = "kidney-Disease-AA"
+project_name = "kidneyDiseaseClassifier"
 
 list_of_files = [
     ".github/workflows/.gitkeep",
