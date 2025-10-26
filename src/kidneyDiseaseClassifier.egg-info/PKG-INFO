@@ -5,10 +5,27 @@ Summary: A kidney disease classifier
 Home-page: https://github.com/alhakimia542-ctrl/kidney-Disease-AA
 Author: alhakimia542-ctrl
 Author-email: alhakimia542@gmail.com
-License: UNKNOWN
 Project-URL: Bug Tracker, https://github.com/alhakimia542-ctrl/kidney-Disease-AA/issues
-Description: # kidney-Disease-AA
-        kidney-Disease
-        
-Platform: UNKNOWN
 Description-Content-Type: text/markdown
+
+# kidney-Disease-AA
+
+
+## How to install
+
+Clone the repository
+
+```bash
+git https://github.com/alhakimia542-ctrl/kidney-Disease-AA
+
+
+cd Kidney-Disease-Classification-MLflow-DVC
+
+
+python -m venv Kindney
+source Kindney/Scripts/activate
+
+
+pip install -r requirements.txt
+
+
